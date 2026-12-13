@@ -1,187 +1,228 @@
 <html lang="en">
+  <head>
+    <title>PrintForge</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
 
-<head>
-  <title>PrintForge</title>
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
+  <body>
+    <!-- NAVBAR START -->
+    <header className="bg-white w-full">
+      <nav className="flex justify-between px-6 py-4 pr-2">
+        <a href="index.html">
+          <div className="relative cursor-pointer">
+            <img
+              src="/img/printforge-logo.svg"
+              alt="PrintForge Logo"
+              className="hidden md:block w-[200px] h-auto"
+            />
 
-<body>
-
-<!-- NAVBAR START -->
-<header className="w-full bg-white">
-  <nav className="flex justify-between px-6 py-4 pr-2">
-    <a href="index.html">
-      <div className="relative cursor-pointer">
-
-        <img
-          src="/img/printforge-logo.svg"
-          alt="PrintForge Logo"
-          className="w-[200px] h-auto hidden md:block"
-        />
-
-        <img
-          src="/img/printforge-logo-icon.svg"
-          alt="PrintForge Logo"
-          className="w-[40px] h-auto block md:hidden"
-        />
-      </div>
-    </a>
-    <ul className="flex items-center gap-1.5">
-      <li className="text-sm uppercase">
-        <a
-          className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700 text-orange-400"
-          href="3d-models.html">3D Models</a>
-      </li>
-      <li className="text-sm uppercase">
-        <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-           href="about.html">About</a>
-      </li>
-    </ul>
-  </nav>
-</header>
-<!-- NAVBAR END -->
-
-<!-- 3D MODELS PAGE START -->
-<div className="relative flex flex-col min-h-screen md:flex-row">
-
-  <!-- CATEGORIES NAV START -->
-  <aside
-    className="sticky top-0 z-10 w-full bg-white border-b border-gray-200 md:fixed md:w-64 md:top-1/2 md:-translate-y-1/2 md:border-none">
-    <div className="relative">
-      <nav className="w-full overflow-x-auto md:overflow-visible scrollbar-hide">
-        <ul className="flex px-4 py-3 whitespace-nowrap md:flex-col md:p-0 md:space-x-0 md:space-y-3">
+            <img
+              src="/img/printforge-logo-icon.svg"
+              alt="PrintForge Logo"
+              className="md:hidden block w-[40px] h-auto"
+            />
+          </div>
+        </a>
+        <ul className="flex items-center gap-1.5">
           <li className="text-sm uppercase">
             <a
-              className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700 text-orange-400"
-              href="3d-models.html">All</a>
+              className="px-4 py-2 rounded-md text-gray-700 text-orange-400 hover:text-orange-400 transition-colors cursor-pointer"
+              href="3d-models.html"
+              >3D Models</a
+            >
           </li>
-
           <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">3D Printer</a>
+            <a
+              className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+              href="about.html"
+              >About</a
+            >
           </li>
-
-          <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">Art</a>
-          </li>
-
-          <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">Education</a>
-          </li>
-
-          <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">Fashion</a>
-          </li>
-
-          <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">Hobby & DIY</a>
-          </li>
-
-          <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">Household</a>
-          </li>
-
-          <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">Miniatures</a>
-          </li>
-
-          <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">Props & Cosplay</a>
-          </li>
-
-          <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">Tools</a>
-          </li>
-
-          <li className="text-sm uppercase">
-            <a className="px-4 py-2 transition-colors rounded-md cursor-pointer hover:text-orange-400 text-gray-700"
-               href="category.html">Toys & Games</a>
-          </li>
-
         </ul>
       </nav>
-      <!--Fading edge/gradient for horizontal scroll hint on mobile-->
-      <div
-        className="absolute top-0 right-0 w-8 h-full pointer-events-none bg-gradient-to-l from-white to-transparent md:hidden"/>
-    </div>
-  </aside>
-  <!-- CATEGORIES NAV END -->
+    </header>
+    <!-- NAVBAR END -->
 
-  <!-- 3D MODELS CONTENT START -->
-  <main className="flex-1 p-4 md:ml-64">
-
-    <!-- SEARCH FORM START -->
-    <form className="w-full px-5 md:px-0 md:max-w-xl">
-      <input
-        type="text"
-        id="search"
-        name="search"
-        placeholder="E.g. dragon"
-        autoComplete="off"
-        className="w-full py-3 pl-5 pr-5 text-sm placeholder-gray-500 bg-white border border-[#606060] rounded-full focus:border-[#606060] focus:outline-none focus:ring-0 md:text-base"
-      />
-    </form>
-    <!-- SEARCH FORM END -->
-
-    <!-- MODELS GRID START -->
-    <div className="container px-4 py-8 mx-auto">
-      <h1 className="mb-8 text-3xl font-bold">3D Models</h1>
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-
-        <!-- MODEL CARD START -->
-          <a
-            href="single.html"
-            className="block group hover:shadow-[0_5px_12px_rgba(0,0,0,0.1)] hover:-translate-y-[3px] transition-all"
+    <!-- 3D MODELS PAGE START -->
+    <div className="relative flex md:flex-row flex-col min-h-screen">
+      <!-- CATEGORIES NAV START -->
+      <aside
+        className="top-0 md:top-1/2 z-10 md:fixed sticky bg-white border-gray-200 border-b md:border-none w-full md:w-64 md:-translate-y-1/2"
+      >
+        <div className="relative">
+          <nav
+            className="w-full md:overflow-visible overflow-x-auto scrollbar-hide"
           >
-            <div className="overflow-hidden transition-shadow bg-white rounded-lg shadow-md hover:shadow-lg"
-                 role="article">
-              <div className="relative aspect-square">
-                <img
-                  src="/img/placeholder.png"
-                  alt="Articulated Dragon"
-                  className="absolute inset-0 object-cover w-full h-full"
-                />
-              </div>
-              <div className="p-4">
-                <div className="mb-4">
-                  <h2 className="text-xl font-semibold text-gray-800 line-clamp-2 leading-tight">
-                    Articulated Dragon
-                  </h2>
+            <ul
+              className="flex md:flex-col md:space-x-0 md:space-y-3 md:p-0 px-4 py-3 whitespace-nowrap"
+            >
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 text-orange-400 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="3d-models.html"
+                  >All</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >3D Printer</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >Art</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >Education</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >Fashion</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >Hobby & DIY</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >Household</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >Miniatures</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >Props & Cosplay</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >Tools</a
+                >
+              </li>
+
+              <li className="text-sm uppercase">
+                <a
+                  className="px-4 py-2 rounded-md text-gray-700 hover:text-orange-400 transition-colors cursor-pointer"
+                  href="category.html"
+                  >Toys & Games</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <!--Fading edge/gradient for horizontal scroll hint on mobile-->
+          <div
+            className="md:hidden top-0 right-0 absolute bg-gradient-to-l from-white to-transparent w-8 h-full pointer-events-none"
+          />
+        </div>
+      </aside>
+      <!-- CATEGORIES NAV END -->
+
+      <!-- 3D MODELS CONTENT START -->
+      <main className="flex-1 md:ml-64 p-4">
+        <!-- SEARCH FORM START -->
+        <form className="px-5 md:px-0 w-full md:max-w-xl">
+          <input
+            type="text"
+            id="search"
+            name="search"
+            placeholder="E.g. dragon"
+            autocomplete="off"
+            className="bg-white py-3 pr-5 pl-5 border border-[#606060] focus:border-[#606060] rounded-full focus:outline-none focus:ring-0 w-full text-sm md:text-base placeholder-gray-500"
+          />
+        </form>
+        <!-- SEARCH FORM END -->
+
+        <!-- MODELS GRID START -->
+        <div className="mx-auto px-4 py-8 container">
+          <h1 className="mb-8 font-bold text-3xl">3D Models</h1>
+          <div
+            className="gap-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+          >
+            <!-- MODEL CARD START -->
+            <a
+              href="single.html"
+              className="group block hover:shadow-[0_5px_12px_rgba(0,0,0,0.1)] transition-all hover:-translate-y-[3px]"
+            >
+              <div
+                className="bg-white shadow-md hover:shadow-lg rounded-lg overflow-hidden transition-shadow"
+                role="article"
+              >
+                <div className="relative aspect-square">
+                  <img
+                    src="/img/placeholder.png"
+                    alt="Articulated Dragon"
+                    className="absolute inset-0 w-full h-full object-cover"
+                  />
                 </div>
-                <p className="text-gray-800 text-sm line-clamp-2 min-h-[2.5rem] leading-[1.25rem]">
-                  A detailed dragon model with movable joints and wings
-                </p>
-                <div className="mt-2">
-                  <span
-                    className="inline-block bg-transparent border border-gray-400 rounded-full px-3 py-1 text-sm text-gray-800">
+                <div className="p-4">
+                  <div className="mb-4">
+                    <h2
+                      className="font-semibold text-gray-800 text-xl line-clamp-2 leading-tight"
+                    >
+                      Articulated Dragon
+                    </h2>
+                  </div>
+                  <p
+                    className="min-h-[2.5rem] text-gray-800 text-sm line-clamp-2 leading-[1.25rem]"
+                  >
+                    A detailed dragon model with movable joints and wings
+                  </p>
+                  <div className="mt-2">
+                    <span
+                      className="inline-block bg-transparent px-3 py-1 border border-gray-400 rounded-full text-gray-800 text-sm"
+                    >
                       Toys & Games
-                  </span>
-                </div>
-                <div className="flex items-center mt-2 text-gray-600">
-                  <span>&hearts; 1847</span>
+                    </span>
+                  </div>
+                  <div className="flex items-center mt-2 text-gray-600">
+                    <span>&hearts; 1847</span>
+                  </div>
                 </div>
               </div>
-            </div>
-          </a>
-        <!-- MODEL CARD END -->
-
-
-      </div>
+            </a>
+            <!-- MODEL CARD END -->
+          </div>
+        </div>
+        <!-- MODEL GRID END -->
+      </main>
+      <!-- 3D MODELS CONTENT END -->
     </div>
-    <!-- MODEL GRID END -->
-
-  </main>
-  <!-- 3D MODELS CONTENT END -->
-</div>
-<!-- 3D MODELS PAGE END -->
-
-</body>
+    <!-- 3D MODELS PAGE END -->
+  </body>
 </html>

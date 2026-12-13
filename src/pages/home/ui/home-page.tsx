@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export const HomePage = () => {
@@ -25,10 +26,14 @@ export const HomePage = () => {
             </Link>
           </div>
         </div>
-        <img
-          src="/img/hero-image.png"
-          className="rounded-lg w-[350px] h-auto"
+
+        <Image
           alt="Hero Image"
+          src={"/img/hero-image.png"}
+          className="rounded-lg w-87.5 h-auto"
+          width={1206}
+          height={1201}
+          loading="eager"
         />
       </section>
     </main>

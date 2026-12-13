@@ -1,4 +1,4 @@
-import React from "react";
+import Image from "next/image";
 
 export const AboutPage = () => {
   return (
@@ -10,10 +10,12 @@ export const AboutPage = () => {
 
         <div className="items-center gap-8 grid md:grid-cols-2 mb-12">
           <div className="relative w-full h-[300px]">
-            <img
+            <Image
               src="/img/hero-image-square.png"
               alt="PrintForge Community - A group of makers collaborating on 3D printing projects"
               className="absolute inset-0 rounded-lg w-full h-full object-cover"
+              width={724}
+              height={724}
             />
           </div>
           <div>
@@ -92,10 +94,10 @@ export const AboutPage = () => {
             possible with 3D printing.
           </p>
           <p className="text-gray-700">
-            Whether you&apos;re a hobbyist looking for your next weekend project, an
-            educator seeking teaching materials, or a professional designer
-            wanting to share your creations, PrintForge provides the tools and
-            community to support your journey in 3D printing.
+            Whether you&apos;re a hobbyist looking for your next weekend
+            project, an educator seeking teaching materials, or a professional
+            designer wanting to share your creations, PrintForge provides the
+            tools and community to support your journey in 3D printing.
           </p>
         </div>
       </section>
