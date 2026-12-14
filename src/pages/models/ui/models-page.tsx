@@ -3,9 +3,9 @@ import { ModelsGrid } from "@/widgets/models-grid";
 
 export const ModelsPage = () => {
   return (
-    <main className="flex-1 md:ml-64 p-4">
+    <div>
       <ModelSearch />
       <ModelsGrid />
-    </main>
+    </div>
   );
 };
