@@ -1,4 +1,4 @@
-import { ModelCard } from "@/entities/model/ui/model-card";
+import { ModelCard } from "@/entities/model";
 
 export const ModelsGrid = () => {
   return (
